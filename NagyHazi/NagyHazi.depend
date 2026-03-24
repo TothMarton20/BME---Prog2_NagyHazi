@@ -1,0 +1,97 @@
+# depslib dependency file v1.0
+1716126066 source:g:\#marci\egyetem\prog 2\.nhf\nagyhazi\main.cpp
+	<iostream>
+	"Registry.h"
+	"FileHandler.h"
+
+1716028110 g:\#marci\egyetem\prog 2\.nhf\nagyhazi\registry.h
+	"team.h"
+	<vector>
+	<memory>
+
+1716028092 g:\#marci\egyetem\prog 2\.nhf\nagyhazi\team.h
+	<string>
+	"Sport.h"
+
+1716027893 g:\#marci\egyetem\prog 2\.nhf\nagyhazi\sport.h
+
+1716028123 g:\#marci\egyetem\prog 2\.nhf\nagyhazi\filehandler.h
+	"Registry.h"
+	<string>
+
+1716146177 source:g:\#marci\egyetem\prog 2\.nhf\nagyhazi\filehandler.cpp
+	"FileHandler.hpp"
+	<fstream>
+	<iostream>
+	<sstream>
+
+1716134153 source:g:\#marci\egyetem\prog 2\.nhf\nagyhazi\registry.cpp
+	"Registry.hpp"
+	<iostream>
+
+1716140907 source:g:\#marci\egyetem\prog 2\.nhf\nagyhazi\team.cpp
+	"Team.hpp"
+
+1716147317 source:g:\#marci\egyetem\prog 2\.nhf\nagyhazi\test.cpp
+	"gtest_lite.h"
+	"Registry.hpp"
+	"FileHandler.hpp"
+	<vector>
+	<string>
+
+1716126767 source:g:\#marci\egyetem\prog 2\.nhf\nagyhazi\memtrace.cpp
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<time.h>
+	<ctype.h>
+	"memtrace.h"
+
+1716138796 g:\#marci\egyetem\prog 2\.nhf\nagyhazi\memtrace.h
+	<new>
+	<cstdio>
+	<stdlib.h>
+	<iostream>
+	<fstream>
+	<sstream>
+	<vector>
+	<list>
+	<map>
+	<algorithm>
+	<functional>
+	<memory>
+	<iomanip>
+	<locale>
+	<typeinfo>
+	<ostream>
+	<stdexcept>
+	<ctime>
+	<iterator>
+	<regex>
+
+1716142886 g:\#marci\egyetem\prog 2\.nhf\nagyhazi\gtest_lite.h
+	<iostream>
+	<cassert>
+	<cmath>
+	<cstring>
+	<limits>
+	<cstdlib>
+	<string>
+	<fstream>
+	<iterator>
+	<regex>
+	"memtrace.h"
+
+1716147791 g:\#marci\egyetem\prog 2\.nhf\nagyhazi\team.hpp
+	<string>
+
+1716138835 g:\#marci\egyetem\prog 2\.nhf\nagyhazi\registry.hpp
+	"Team.hpp"
+	<vector>
+	<string>
+
+1716147952 g:\#marci\egyetem\prog 2\.nhf\nagyhazi\filehandler.hpp
+	<string>
+	<vector>
+	"Team.hpp"
+
